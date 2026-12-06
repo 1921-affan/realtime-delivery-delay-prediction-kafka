@@ -33,6 +33,8 @@ Then open Grafana at http://localhost:3000 (login from your `.env`) and Kafka UI
 
 ## Dataset
 
+> **Our prepared dataset is on Kaggle:** [Olist Delivery Delay Prediction (Streaming Ready)](https://www.kaggle.com/datasets/affanasir/olist-delivery-delay-prediction-streaming-ready) — the files in `data/` with a full data card and column descriptions.
+
 ### Source
 
 **Brazilian E-Commerce Public Dataset by Olist**, available on Kaggle at <https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce>: real, anonymised orders from the Olist marketplace in Brazil, placed between 2016 and 2018. It records each order's full life (purchase, payment approval, hand-over to the carrier, delivery) together with the delivery date that was **promised** to the customer, which is what makes delay prediction possible. It is split over 9 linked tables:
